@@ -1,0 +1,13 @@
+h1, h2 {color: #177aec; text-align: center; text-decoration: underline;}
+
+p, label, li, table { color: #313131;}
+
+.destaque-menu {color: #e23131;}
+.destaque-tabela {color: #e23131;}
+.destaque-label {color: #e23131;}
+
+body {font-family: "Oswald", sans-serif;}
+
+p::first-letter {font-size: 2em;}
+
+footer {font-size: 11px;}

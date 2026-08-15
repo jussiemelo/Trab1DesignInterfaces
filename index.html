@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conhecendo o Hardware</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <h1> Por Dentro de um Computador: Conheça Seus Componentes </h1>
+        <p>
+            Você já parou para pensar no que existe dentro de um computador e como cada peça funciona? 
+            Um computador é formado por diversos componentes, e cada um deles possui uma função importante 
+            para que o equipamento consiga executar programas, armazenar arquivos e realizar tarefas. 
+            Neste conteúdo, você vai conhecer de forma simples os principais componentes de um computador 
+            e entender qual é a função de cada um.
+        </p>
+    </header>
+
+    <nav>
+        <ul>
+            <li>Página inicial</li>
+            <li class="destaque-menu">Processador</li>
+            <li>Memória RAM</li>
+            <li>Placa-mãe</li>
+            <li>Armazenamento</li>
+            <li>Placa de vídeo</li>
+            <li>Fonte de Alimentação</li>
+        </ul>
+    </nav>
+
+    <main>
+        <h2>O que existe dentro de um computador?</h2>
+        <p>
+            Um computador possui diversos componentes trabalhando em conjunto. 
+            Cada peça possui uma função específica e depende das outras para que 
+            o sistema funcione corretamente.
+            Os principais componentes são:
+        </p>
+
+        <ul>
+            <li>Processador (CPU)</li>
+            <li>Memória RAM</li>
+            <li>Placa-mãe</li>
+            <li>Armazenamento (SSD ou HD)</li>
+            <li>Placa de vídeo (GPU)</li>
+            <li>Fonte de Alimentação</li>
+        </ul>
+
+        <h2>Mas afinal, para que serve cada componente?</h2>
+        <p>
+            Cada componente do computador possui uma função diferente. 
+            O processador é responsável por executar instruções e realizar cálculos. 
+            A memória RAM armazena temporariamente os dados que estão sendo utilizados pelo computador. 
+            Já a placa-mãe conecta os diferentes componentes, permitindo que eles se comuniquem.
+
+            O SSD ou HD é utilizado para armazenar arquivos, programas e o sistema operacional. 
+            A placa de vídeo é responsável pelo processamento de imagens e vídeos, sendo especialmente 
+            importante para jogos e aplicações gráficas. Por fim, a fonte de alimentação fornece energia para todos os componentes.
+
+            Um computador funciona graças ao trabalho conjunto de vários componentes. 
+            Cada peça possui uma função específica, mas todas precisam se comunicar para que o computador consiga 
+            funcionar corretamente. Conhecer essas peças também ajuda na hora de escolher, montar ou fazer manutenção em um computador.
+        </p>
+
+        <h2>Estrutura do computador</h2>
+        <table border="1">
+            <caption>Em resumo!</caption>
+            <thead>
+                <tr class="destaque-tabela">
+                    <th>Componente</th>
+                    <th>Função</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Processador</td>
+                    <td>Executa instruções e cálculos</td>
+                </tr>
+                <tr>
+                    <td>Memória RAM</td>
+                    <td>Armazena dados temporariamente</td>
+                </tr>
+                <tr>
+                    <td>Placa-mãe</td>
+                    <td>Conecta os componentes</td>
+                </tr>
+                <tr>
+                    <td>SSD/HD</td>
+                    <td>Armazena arquivos e programas</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td>Fonte</td>
+                    <td>Fornece energia ao computador</td>
+                </tr>
+            </tfoot>
+        </table>
+
+        <h2>Saiba mais!</h2>
+        <a href="https://www.ibm.com/br-pt/think/topics/hardware" target="_blank">
+            <img src="img/ibm-pc.jpg" alt="ibmpc" width="320" height="200">
+        </a>
+        <img src="img/pc.jpg" alt="pc" width="320" height="200">
+
+        <h2>Aprenda a montar seu computador!</h2>
+
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/Hs15gJiPW8Q?si=32Tb7G0l0xzJX_i3" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        <h2>Ficou com alguma dúvida?</h2>
+        <p>Preencha o formulário abaixo e fale com a gente.</p>
+
+        <form method="post" action="recebe.php">
+            <fieldset>
+
+                <label for="nome" class="destaque-label">Nome:</label>
+                <input type="text" name="nome" id="nome" placeholder="Digite seu nome"><br><br>
+
+                <label for="email" class="destaque-label">Email:</label>
+                <input type="email" name="email" id="email" placeholder="Digite seu email"><br><br>
+
+                <label for="tel" class="destaque-label">Telefone:</label>
+                <input type="tel" name="telefone" id="tel" placeholder="(xx) xxxxx-xxxx"><br><br>
+
+                <label for="idade">Idade:</label>
+                <input type="number" name="idade" id="idade" placeholder="Sua idade"><br><br>
+
+                <label for="senha">Senha:</label>
+                <input type="password" name="senha" id="senha" placeholder="Senha" maxlength="8"><br><br>
+
+                <label for="comentario">Mensagem:</label>
+                <textarea id="comentario" name="mensagem" placeholder="Digite sua mensagem" cols="20"
+                    rows="5"></textarea><br><br>
+
+                <input type="submit" name="enviar" value="Enviar">
+
+            </fieldset>
+        </form>
+
+        <footer>
+            <p>Página desenvolvida por Jussiê Melo como parte de um projeto da disciplina de Design de Interfaces, no IFRS - Rio Grande/RS, do curso de Tecnologia em Análise e Desenvolvimento de Sistemas (TADS).</p>
+        </footer>
+
+    </main>
+</body>
+
+</html>
